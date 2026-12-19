@@ -1,0 +1,15 @@
+{
+  "title": "The Terminal Cross",
+  "sku": "mira.ttc",
+  "id": "the-terminal-cross",
+  "profile": "desk",
+  "width": 1100,
+  "height": 760,
+  "debug": false,
+  "port": 43362,
+  "spawn": "python serve_rom.py",
+  "description": "MIRA terminal desk. Files per color, glass import on IO, notes as rosedocs.",
+  "producer_id": "mira",
+  "producer": "MIRA",
+  "producer_chip": "mira"
+}

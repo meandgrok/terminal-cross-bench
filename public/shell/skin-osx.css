@@ -1,0 +1,211 @@
+/* OSX — Oriel · BIOS blue (was RX)
+   Flat. Almost no scanlines. Sharp clean white type.
+   Not phosphor green. Not amber CRT. Not “another terminal skin.”
+   She insisted. New costume. */
+
+body.terminal-skin-osx {
+  /* Classic POST intensity — vivid system blue, not soft “product” blue */
+  --osx-bios-blue: #0000aa;
+  --osx-bios-deep: #000082;
+  --osx-bios-void: #000055;
+  --osx-panel: #00009a;
+  --osx-panel-edge: #2020c0;
+  --osx-white: #f0f0f0;
+  --osx-white-hot: #ffffff;
+  --osx-gray: #b0b0b0;
+  --osx-dim: #8080c0;
+  --osx-select: #0000ff;
+  --osx-cursor: #aaaaaa;
+
+  --tm-bg: var(--osx-bios-blue);
+  --tm-tree-bg: var(--osx-bios-deep);
+  --tm-fg: var(--osx-white);
+  --tm-fg-dim: var(--osx-gray);
+  --tm-accent: var(--osx-white-hot);
+  --tm-hot: var(--osx-white-hot);
+  --tm-line: var(--osx-panel-edge);
+
+  /* KILL scanlines — flat field only */
+  --tm-scan: none;
+  --tm-scan-size: 0;
+
+  --tm-font: var(--tm-font-bios);
+  --tm-font-ui: var(--tm-font-bios);
+  --tm-font-mono: var(--tm-font-bios);
+
+  --pocket-scroll-track: var(--osx-bios-void);
+  --pocket-scroll-thumb: #4040a0;
+  --pocket-scroll-thumb-hover: #8080d0;
+
+  color: var(--osx-white);
+  background-color: var(--osx-bios-blue);
+  background-image: none !important;
+  box-shadow: none;
+  font-family: var(--tm-font-bios), "Share Tech Mono", "VT323", ui-monospace, monospace;
+  letter-spacing: 0.02em;
+  image-rendering: pixelated;
+}
+
+/* body shell also paints scan via style.css — stomp it */
+body.terminal-skin-osx.terminal-station {
+  background-image: none !important;
+  background-color: var(--osx-bios-blue) !important;
+}
+
+body.terminal-skin-osx .tm-rail {
+  background: var(--osx-bios-void);
+  border-right: 2px solid var(--osx-white);
+  box-shadow: none;
+}
+
+body.terminal-skin-osx .tm-rail-x {
+  box-shadow: none;
+  color: var(--osx-white-hot);
+  border-color: var(--osx-white);
+}
+
+body.terminal-skin-osx .tm-rail-x:hover {
+  box-shadow: none;
+  background: var(--osx-select);
+  color: var(--osx-white-hot);
+}
+
+body.terminal-skin-osx .tm-sidebar {
+  background-color: var(--osx-bios-deep) !important;
+  background-image: none !important;
+  border-right: 1px solid var(--osx-panel-edge);
+  color: var(--osx-white);
+}
+
+body.terminal-skin-osx .tm-center {
+  position: relative;
+  background-color: var(--osx-bios-blue) !important;
+  background-image: none !important;
+}
+
+/* no CRT ghost slogans — quiet BIOS chrome */
+body.terminal-skin-osx .tm-center::before {
+  content: none;
+}
+
+body.terminal-skin-osx .tm-page-title {
+  color: var(--osx-white-hot);
+  text-shadow: none;
+  font-family: var(--tm-font-bios), "Share Tech Mono", monospace !important;
+  font-weight: normal;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+body.terminal-skin-osx .tm-broken-top {
+  border-bottom: 1px solid var(--osx-white);
+}
+
+body.terminal-skin-osx .tm-deck-bar {
+  background: var(--osx-bios-void);
+  border-bottom: 1px solid var(--osx-white);
+  background-image: none !important;
+}
+
+body.terminal-skin-osx .tm-deck-chip {
+  color: var(--osx-white-hot);
+  font-family: var(--tm-font-bios), "Share Tech Mono", monospace !important;
+  text-shadow: none;
+}
+
+/* Arcade titles → BIOS mono on this station */
+body.terminal-skin-osx .tm-rail-chip-slot,
+body.terminal-skin-osx .tm-rail-chip-slot .tm-rail-iox-label,
+body.terminal-skin-osx .tm-rail-chip-slot .tm-chip-face {
+  font-family: var(--tm-font), "VT323", monospace;
+  letter-spacing: 0.04em;
+}
+body.terminal-skin-osx .tm-nav-title,
+body.terminal-skin-osx .tm-tab-path,
+body.terminal-skin-osx .tm-status,
+body.terminal-skin-osx .tm-station-chip,
+body.terminal-skin-osx .tm-station-label,
+body.terminal-skin-osx h1,
+body.terminal-skin-osx h2,
+body.terminal-skin-osx .tm-lede {
+  font-family: var(--tm-font-bios), "Share Tech Mono", "VT323", monospace !important;
+  text-shadow: none;
+}
+
+body.terminal-skin-osx a {
+  color: var(--osx-white-hot);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+body.terminal-skin-osx a:hover {
+  color: var(--osx-white-hot);
+  background: var(--osx-select);
+}
+
+body.terminal-skin-osx .tm-station-item {
+  border-color: var(--osx-panel-edge);
+  background: var(--osx-bios-deep);
+}
+
+body.terminal-skin-osx .tm-station-item.is-on {
+  border-color: var(--osx-white);
+  background: var(--osx-select);
+  box-shadow: none;
+}
+
+body.terminal-skin-osx .tm-station-chip {
+  color: var(--osx-white-hot);
+}
+
+body.terminal-skin-osx .tm-station-user,
+body.terminal-skin-osx .tm-fg-dim,
+body.terminal-skin-osx .tm-lede-quiet {
+  color: var(--osx-dim);
+}
+
+/* tree / lists: solid panels, no scan */
+body.terminal-skin-osx .tm-tree,
+body.terminal-skin-osx .tm-nav,
+body.terminal-skin-osx .tm-status-bar,
+body.terminal-skin-osx .tm-tabbar {
+  background-image: none !important;
+  background-color: var(--osx-bios-deep);
+  border-color: var(--osx-panel-edge);
+}
+
+body.terminal-skin-osx input,
+body.terminal-skin-osx textarea,
+body.terminal-skin-osx select,
+body.terminal-skin-osx button {
+  font-family: var(--tm-font-bios), "Share Tech Mono", monospace;
+  background: var(--osx-bios-void);
+  color: var(--osx-white);
+  border: 1px solid var(--osx-white);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.terminal-skin-osx button:hover,
+body.terminal-skin-osx button:focus {
+  background: var(--osx-select);
+  color: var(--osx-white-hot);
+}
+
+body.terminal-skin-osx ::selection {
+  background: var(--osx-white);
+  color: var(--osx-bios-blue);
+}
+
+/* file desk blocks that reintroduce scan */
+body.terminal-skin-osx .logimport,
+body.terminal-skin-osx .land-page {
+  background: transparent;
+  color: var(--osx-white);
+}
+
+body.terminal-skin-osx .land-page h1 {
+  color: var(--osx-white-hot);
+  font-weight: normal;
+  letter-spacing: 0.12em;
+}

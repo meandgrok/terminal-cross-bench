@@ -1,0 +1,16 @@
+work/wip/
+work/exports/
+work/glass/
+work/dossier/
+work/catalog.json
+work/catalog.md
+glass/
+mail/messages/*.json
+media/*
+!media/.gitkeep
+desk-server.log
+*.log
+__pycache__/
+*.pyc
+.env
+*.local
